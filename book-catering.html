@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Book Catering | Premium Food Delivery</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.8.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Great+Vibes&family=Playfair+Display:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <!-- <link rel="stylesheet" href="./assets/css/style.css"> -->
+</head>
+
+<style>
+    :root {
+        --primary-color: #ff6b35;
+        --dark-text: #2d2d2d;
+        --light-bg: #fdfbf9;
+        --card-shadow: 0 15px 35px rgba(0, 0, 0, 0.06);
+    }
+
+    .breadcrumb-item+.breadcrumb-item::before {
+        color: white !important;
+    }
+
+    .breadcrumb-item a {
+        text-decoration: none;
+        color: var(--primary-color);
+    }
+
+    body {
+        font-family: 'Poppins', sans-serif;
+        background-color: var(--light-bg);
+        color: var(--dark-text);
+    }
+
+
+    h2,
+    h3,
+    h4,
+    h5 {
+        font-family: 'Playfair Display', serif;
+        font-weight: 800 !important;
+        color: black;
+    }
+
+
+    /* ===== Header  === */
+
+    .custom-navbar {
+        background-color: #010201;
+        padding: 15px 20px;
+        border-radius: 50px;
+    }
+
+    .navbar-brand {
+        color: white !important;
+        font-weight: 600;
+        font-size: 1.5rem;
+        align-items: center;
+        display: flex;
+        gap: 10px;
+    }
+
+    .navbar-brand i {
+        color: var(--primary);
+    }
+
+    .active-1 {
+        color: #f05a22 !important;
+        border-bottom: solid 1px #f05a22;
+    }
+
+    .nav-link {
+        color: #ddd !important;
+        font-size: 0.95rem;
+        margin: 0 10px;
+        transition: color 0.3s;
+    }
+
+    .nav-link:hover {
+        color: #d25d32 !important;
+    }
+
+    .nav-icons i {
+        color: white;
+        margin-right: 15px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .nav-icons i:hover {
+        color: var(--primary);
+    }
+
+
+
+    .btn-primary-custom {
+        font-family: 'Plus Jakarta Sans', sans-serif !important;
+
+    }
+
+    .navbar-nav .nav-link {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        font-weight: 500;
+    }
+
+    .font {
+        font-family: 'Plus Jakarta Sans', sans-serif !important;
+    }
+
+    h2,
+    h3,
+    h4,
+    h5 {
+        font-family: 'Playfair Display', serif;
+        font-weight: 800 !important;
+        color: black;
+    }
+
+    p {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    .navbar-brand span {
+        font-family: 'Playfair Display', serif;
+        font-size: 30px;
+    }
+
+    /* ==== End Navbar ==== */
+
+    .fs20 {
+        font-size: 18px;
+    }
+
+    .gray {
+        color: rgb(92, 87, 87);
+    }
+
+
+
+    /* --- Buttons --- */
+    .btn {
+        background-color: #f05a22;
+        color: white;
+        border-radius: 30px;
+        padding: 15px 25px;
+        font-weight: 700;
+        border: none;
+        transition: all 0.3s ease;
+        font-family: 'Playfair Display', serif;
+
+
+    }
+
+    .btn:hover {
+        background-color: #d14918;
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(240, 90, 34, 0.3);
+        color: white;
+    }
+
+    .orange-1 {
+        color: #f05a22;
+        font-weight: 900;
+    }
+
+
+
+
+    /* --- Hero Section --- */
+    .catering-hero {
+        padding: 100px 0;
+        background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+            url('https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&q=80&w=1920') center/cover;
+        color: #fff;
+        text-align: center;
+    }
+
+    /* --- Process Steps --- */
+    .step-card {
+        text-align: center;
+        padding: 30px;
+        transition: 0.3s;
+    }
+
+    .step-number {
+        width: 60px;
+        height: 60px;
+        background: var(--primary-color);
+        color: #fff;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.5rem;
+        font-weight: 700;
+        margin: 0 auto 20px;
+        box-shadow: 0 8px 20px rgba(255, 107, 53, 0.3);
+    }
+
+    /* --- Booking Form Card --- */
+    .booking-container {
+        background: #fff;
+        border-radius: 30px;
+        box-shadow: var(--card-shadow);
+        padding: 50px;
+        margin-top: -80px;
+        position: relative;
+        z-index: 5;
+    }
+
+    .form-label {
+        font-weight: 500;
+        font-size: 0.9rem;
+        color: #555;
+    }
+
+    .form-control,
+    .form-select {
+        border: 1px solid #eee;
+        padding: 12px 15px;
+        border-radius: 12px;
+        background: #f9f9f9;
+        transition: 0.3s;
+    }
+
+    .form-control:focus {
+        border-color: var(--primary-color);
+        background: #fff;
+        box-shadow: none;
+    }
+
+    .btn-book {
+        background: var(--primary-color);
+        color: #fff;
+        border: none;
+        padding: 15px 40px;
+        border-radius: 50px;
+        font-weight: 600;
+        width: 100%;
+        transition: 0.3s;
+    }
+
+    .btn-book:hover {
+        background: #e55a2b;
+        transform: translateY(-2px);
+        box-shadow: 0 10px 20px rgba(255, 107, 53, 0.3);
+    }
+
+    /* --- Service Selection Chips --- */
+    .catering-type-input {
+        display: none;
+    }
+
+    .catering-type-label {
+        display: block;
+        padding: 15px;
+        border: 1px solid #eee;
+        border-radius: 15px;
+        cursor: pointer;
+        transition: 0.3s;
+        text-align: center;
+        background: #fff;
+    }
+
+    .catering-type-input:checked+.catering-type-label {
+        border-color: var(--primary-color);
+        background: rgba(255, 107, 53, 0.05);
+        color: var(--primary-color);
+        font-weight: 600;
+    }
+
+    /* Animation */
+    .reveal {
+        opacity: 0;
+        transform: translateY(30px);
+        transition: 0.8s all ease;
+    }
+
+    .reveal.active {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+
+
+
+    /* ===  Footer === */
+    .footer-sec {
+        width: 100%;
+        border-radius: 20px;
+        background-image: url(../food-delivery-2/assets/images/card-image.avif);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        margin-top: 25px;
+    }
+
+    footer ul li {
+        margin-top: 10px;
+        list-style: none;
+        color: gray;
+        font-family: 'Plus Jakarta Sans', sans-serif !important;
+    }
+
+    footer ul li:hover {
+        transform: skew(1)
+    }
+
+
+    footer h5 {
+        font-size: 22px;
+        font-family: 'Plus Jakarta Sans', sans-serif !important;
+    }
+
+    footer p {
+        font-size: 17px;
+        font-weight: 500;
+        font-family: 'Plus Jakarta Sans', sans-serif !important;
+
+    }
+
+    footer ul li a {
+        text-decoration: none;
+        color: rgb(110, 110, 110);
+        font-weight: 500;
+        font-size: 17px;
+    }
+
+    .footer-icon {
+        color: #ff6320 !important;
+        font-size: 20px;
+    }
+
+    .icon-1 {
+        background-color: #f36325;
+        padding: 15px;
+        border-radius: 50%;
+        color: white;
+        margin-top: 10px;
+    }
+
+
+
+    /* Hover Eeffct footer */
+
+    footer a {
+        text-decoration: none;
+        color: inherit;
+        position: relative;
+        transition: color 0.3s ease;
+        padding-bottom: 2px;
+    }
+
+    footer a:hover {
+        color: #f36325;
+    }
+
+    footer a::after {
+        content: '';
+        position: absolute;
+        width: 0;
+        height: 2px;
+        bottom: 0;
+        left: 0;
+        background-color: #f36325;
+        transition: width 0.3s ease-in-out;
+    }
+
+    footer a:hover::after {
+        width: 100%;
+    }
+
+
+    .footer-icons a i {
+        transition: all 0.3s ease-in-out;
+        display: inline-block;
+    }
+
+    .footer-icons a:hover i {
+        color: #ffffff;
+        transform: scale(1.0) translateY(-3px);
+        filter: drop-shadow(0px 5px 8px rgba(255, 163, 15, 0.4));
+    }
+
+    .footer-icons a::after {
+        display: none !important;
+    }
+
+    .fs41 {
+        font-size: 45px;
+    }
+
+
+
+
+    @keyframes fadeInCheck {
+        from {
+            opacity: 0;
+            transform: translateY(10px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    /* === End Footer === */
+
+
+
+
+
+    /* Responsive Fixes */
+    @media (max-width: 991px) {
+        .cards-wrapper {
+            justify-content: center;
+        }
+
+        .quote-card,
+        .panels-container,
+        .live-card {
+            margin-top: 20px;
+        }
+
+        .main-heading {
+            font-size: 2.8rem;
+        }
+
+        .offcanvas {
+            background-color: #000000;
+        }
+    }
+
+    @media (min-width: 992px) and (max-width: 1200px) {
+
+        .navbar-brand img {
+            width: 35px;
+        }
+
+        .navbar-brand span {
+            font-family: 'Playfair Display', serif;
+            font-size: 23px;
+        }
+
+    }
+
+    @media (max-width: 540px) {
+
+        .tx {
+            text-align: center !important;
+        }
+
+        .pt-10 {
+            padding-top: 10px !important;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="pt-3 sticky-top">
+
+        <div class="container">
+            <nav class="navbar navbar-expand-lg custom-navbar  sticky-top align-items-center">
+                <a class="navbar-brand" href="./index.html"><img src="./assets/images/logo.png" alt="logo" width="45px">
+                    <span>
+                        Caterly </span></a>
+                <button class="navbar-toggler border-0 shadow-none text-white" type="button" data-bs-toggle="offcanvas"
+                    data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar">
+                    <i class="fas fa-bars fs-3"></i>
+                </button>
+
+                <div class="collapse navbar-collapse d-none d-lg-flex" id="navbarNav">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a class="nav-link" href="./index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./services.html">Services</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./menu.html">Menu</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./events.html">Events</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./contact.html">Content </a></li>
+                    </ul>
+                    <div class="d-flex align-items-center nav-icons">
+                        <i class="fas fa-search"></i>
+                        <i class="fas fa-phone"></i>
+                        <a href="#" class="btn btn-primary-custom ms-3">Book Catering</a>
+                    </div>
+                </div>
+            </nav>
+
+            <div class="offcanvas offcanvas-end " tabindex="-1" id="offcanvasNavbar"
+                aria-labelledby="offcanvasNavbarLabel">
+                <div class="offcanvas-header border-bottom border-secondary">
+                    <h5 class="offcanvas-title" id="offcanvasNavbarLabel">
+                        <img src="./assets/images/logo.png" alt="logo" width="45px"> <span class="text-white ms-3">
+                            Caterly </span>
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
+                        aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                        <li class="nav-item mb-2"><a class="nav-link fs-5" href="./index.html">Home</a></li>
+                        <li class="nav-item mb-2"><a class="nav-link fs-5" href="./services.html">Services</a></li>
+                        <li class="nav-item mb-2"><a class="nav-link fs-5" href="./menu.html">Menu</a></li>
+                        <li class="nav-item mb-2"><a class="nav-link fs-5" href="./about.html">About</a></li>
+                        <li class="nav-item mb-2"><a class="nav-link fs-5" href="./events.html">Events</a></li>
+                        <li class="nav-item mb-2"><a class="nav-link fs-5" href="./events.html">Content </a></li>
+                    </ul>
+                    <div class="mt-4">
+                        <a href="#" class="btn btn-primary-custom w-100">Book Catering</a>
+                    </div>
+                </div>
+            </div>
+    </header>
+    <!-- End Header -->
+
+    <header class="catering-hero">
+        <ol class="breadcrumb justify-content-center">
+            <li class="breadcrumb-item"><a href="#">Home</a></li>
+            <li class="breadcrumb-item " aria-current="page">Menu</li>
+        </ol>
+        <div class="container reveal">
+
+            <h2 class="display-4 fw-600 text-white">Catering for Your <span
+                    style="color: var(--primary-color);">Memorable
+                    Moments</span></h2>
+            <p class="lead">From intimate home dinners to grand corporate galas.</p>
+        </div>
+    </header>
+
+    <section class="container mb-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <div class="booking-container reveal">
+                    <div class="text-center mb-5">
+                        <h2 class="serif-font">Plan Your Event</h2>
+                        <p class="text-muted">Tell us about your event and we'll craft the perfect menu.</p>
+                    </div>
+
+                    <form id="cateringForm">
+                        <div class="row g-4">
+                            <div class="col-12 mb-2">
+                                <label class="form-label d-block text-center mb-3">Select Event Type</label>
+                                <div class="row g-3">
+                                    <div class="col-md-3 col-6">
+                                        <input type="radio" name="eventType" id="wedding" class="catering-type-input"
+                                            checked>
+                                        <label for="wedding" class="catering-type-label"><i
+                                                class="fas fa-ring d-block mb-2"></i> Wedding</label>
+                                    </div>
+                                    <div class="col-md-3 col-6">
+                                        <input type="radio" name="eventType" id="corporate" class="catering-type-input">
+                                        <label for="corporate" class="catering-type-label"><i
+                                                class="fas fa-building d-block mb-2"></i> Corporate</label>
+                                    </div>
+                                    <div class="col-md-3 col-6">
+                                        <input type="radio" name="eventType" id="birthday" class="catering-type-input">
+                                        <label for="birthday" class="catering-type-label"><i
+                                                class="fas fa-birthday-cake d-block mb-2"></i> Party</label>
+                                    </div>
+                                    <div class="col-md-3 col-6">
+                                        <input type="radio" name="eventType" id="other" class="catering-type-input">
+                                        <label for="other" class="catering-type-label"><i
+                                                class="fas fa-ellipsis-h d-block mb-2"></i> Other</label>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label">Full Name</label>
+                                <input type="text" class="form-control" placeholder="Enter your name" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Email Address</label>
+                                <input type="email" class="form-control" placeholder="your@email.com" required>
+                            </div>
+
+                            <div class="col-md-4">
+                                <label class="form-label">Event Date</label>
+                                <input type="date" class="form-control" required>
+                            </div>
+                            <div class="col-md-4">
+                                <label class="form-label">Guest Count</label>
+                                <input type="number" class="form-control" placeholder="Min. 20" min="20" required>
+                            </div>
+                            <div class="col-md-4">
+                                <label class="form-label">Cuisine Preference</label>
+                                <select class="form-select">
+                                    <option selected disabled>Choose Menu...</option>
+                                    <option>Continental Premium</option>
+                                    <option>Authentic Indian</option>
+                                    <option>Asian Fusion</option>
+                                    <option>Mediterranean Delight</option>
+                                </select>
+                            </div>
+
+                            <div class="col-12">
+                                <label class="form-label">Special Requests (Allergies, Theme, etc.)</label>
+                                <textarea class="form-control" rows="4"
+                                    placeholder="Tell us more about your vision..."></textarea>
+                            </div>
+
+                            <div class="col-12 text-center mt-4">
+                                <button type="submit" class="btn btn-book">Check Availability & Get Quote</button>
+                                <p class="small text-muted mt-3"><i class="fas fa-info-circle me-1"></i> No immediate
+                                    payment required. We will contact you with a custom proposal.</p>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5 reveal">
+                <h2 class="serif-font">Simple 3-Step Process</h2>
+                <div class="mx-auto"
+                    style="width: 50px; height: 3px; background: var(--primary-color); border-radius: 5px;"></div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4 reveal">
+                    <div class="step-card">
+                        <div class="step-number">1</div>
+                        <h4>Inquiry</h4>
+                        <p class="text-muted">Fill the form with your event details and cuisine preferences.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 reveal">
+                    <div class="step-card">
+                        <div class="step-number">2</div>
+                        <h4>Consultation</h4>
+                        <p class="text-muted">Our event manager calls you to finalize the menu and tasting.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 reveal">
+                    <div class="step-card">
+                        <div class="step-number">3</div>
+                        <h4>Execution</h4>
+                        <p class="text-muted">Relax while our chefs and staff handle everything on the big day.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer-sec  ">
+        <div class="container">
+            <div class="row g-4 pt-5 ">
+                <div class="col-lg-4 col-md-6 col-sm-6 tx">
+                    <h4 class="mb-4"><img src="./assets/images/footer-logo.png" alt="logo" width="45px"><span
+                            class=" ms-3">Caterly </span></h4>
+                    <p class="text-muted pe-4">Bringing flavor and elegance to <br> every occasion you Since 2014</p>
+                </div>
+                <div class="col-lg-2 col-md-6 col-sm-6 col-6">
+                    <h5 class="footer-title ms-4">Quick Links</h5>
+                    <ul class="footer-links mt-4">
+                        <li><a href="./about.html">About Us</a></li>
+                        <li><a href="./services.html">Our Services</a></li>
+                        <li><a href="./menu.html">Menu</a></li>
+                        <li><a href="./gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-6 col-6">
+                    <h5 class="footer-title ms-4">Services</h5>
+                    <ul class="footer-links  mt-4">
+                        <li><a href="#">Wedding Catering</a></li>
+                        <li><a href="#">Corporate Events</a></li>
+                        <li><a href="#">Private Parties</a></li>
+                        <li><a href="#">Custom Menu</a></li>
+                        <li><a href="#">Event Planning</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-6 col-12">
+                    <h5 class="footer-title ms-4">Contact Us</h5>
+                    <ul class="footer-icons mt-4">
+                        <li class="fw600"><i class="fas fa-phone text-primary me-2  footer-icon "></i> +1 800 123 4567
+                        </li>
+                        <li class="fw600"><i class="fas fa-envelope text-primary me-2  footer-icon "></i>
+                            hello@caterly.com</li>
+                        <li class="fw600"><i class="bi bi-geo-alt footer-icon me-2"></i> 123 loaction Culinery <br> lane
+                            New York, NY 10001</li>
+                        <li class="mt-3">
+                            <a href="#" class="me-3 fs-5 text-dark "><i class="fab fa-instagram icon-1"></i></a>
+                            <a href="#" class="me-3 fs-5 text-dark "><i class="fab fa-facebook icon-1"></i></a>
+                            <a href="#" class="fs-5 text-dark"><i class="fab fa-twitter icon-1"></i></a>
+
+
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="mt-5 mb-4 border-secondary">
+            <div class="text-center text-muted fs18 font fw600 pb-5">
+                &copy; 2026 Caterly. All rights reserved. Crafted with passion for exceptional experiences.
+            </div>
+        </div>
+        </div>
+    </footer>
+    <!-- End  Footer-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 100;
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+        window.addEventListener("scroll", reveal);
+        reveal();
+
+        // Form Submission Mockup
+        document.getElementById('cateringForm').onsubmit = (e) => {
+            e.preventDefault();
+            alert("Thank you! Our catering manager will contact you shortly with a personalized quote.");
+        };
+    </script>
+
+</body>
+
+</html>

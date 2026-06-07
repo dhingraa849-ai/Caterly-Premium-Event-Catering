@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Food Deliver</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.8.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Great+Vibes&family=Playfair+Display:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+
+</head>
+
+
+<body>
+
+    <div class="banner-bg">
+        <div class="container-fulid">
+            <div class="border">
+                <div class="banner-image p-3">
+
+                    <!-- Header -->
+                    <header class="pt-3 sticky-top">
+
+                        <div class="container">
+                            <nav class="navbar navbar-expand-lg custom-navbar  sticky-top align-items-center">
+                                <a class="navbar-brand" href="./index.html"><img src="./assets/images/logo.png"
+                                        alt="logo" width="45px"> <span>
+                                        Caterly </span></a>
+                                <button class="navbar-toggler border-0 shadow-none text-white" type="button"
+                                    data-bs-toggle="offcanvas" data-bs-toggle="offcanvas"
+                                    data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar">
+                                    <i class="fas fa-bars fs-3"></i>
+                                </button>
+
+                                <div class="collapse navbar-collapse d-none d-lg-flex" id="navbarNav">
+                                    <ul class="navbar-nav mx-auto">
+                                        <li class="nav-item"><a class="nav-link active-1" href="./index.html">Home</a>
+                                        </li>
+                                        <li class="nav-item"><a class="nav-link" href="./services.html">Services</a>
+                                        </li>
+                                        <li class="nav-item"><a class="nav-link " href="./menu.html">Menu</a>
+                                        </li>
+                                        <li class="nav-item"><a class="nav-link" href="./about.html">About</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="./events.html">Events</a></li>
+                                        <li class="nav-item"><a class="nav-link active" href="./contact.html">Content
+                                            </a></li>
+                                    </ul>
+                                    <div class="d-flex align-items-center nav-icons">
+                                        <i class="fas fa-search"></i>
+                                        <i class="fas fa-phone"></i>
+                                        <a href="./book-catering.html" class="btn btn-primary-custom ms-3">Book
+                                            Catering</a>
+                                    </div>
+                                </div>
+                            </nav>
+
+                            <div class="offcanvas offcanvas-end " tabindex="-1" id="offcanvasNavbar"
+                                aria-labelledby="offcanvasNavbarLabel">
+                                <div class="offcanvas-header border-bottom border-secondary">
+                                    <h5 class="offcanvas-title" id="offcanvasNavbarLabel">
+                                        <img src="./assets/images/logo.png" alt="logo" width="45px"> <span
+                                            class="text-white ms-3">
+                                            Caterly </span>
+                                    </h5>
+                                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
+                                        aria-label="Close"></button>
+                                </div>
+                                <div class="offcanvas-body">
+                                    <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                                        <li class="nav-item mb-2"><a class="nav-link fs-5 active-1"
+                                                href="./index.html">Home</a>
+                                        </li>
+                                        <li class="nav-item mb-2"><a class="nav-link fs-5"
+                                                href="./services.html">Services</a></li>
+                                        <li class="nav-item mb-2"><a class="nav-link fs-5 " href="./menu.html">Menu</a>
+                                        </li>
+                                        <li class="nav-item mb-2"><a class="nav-link fs-5" href="./about.html">About</a>
+                                        </li>
+                                        <li class="nav-item mb-2"><a class="nav-link fs-5"
+                                                href="./events.html">Events</a></li>
+                                        <li class="nav-item mb-2"><a class="nav-link fs-5 "
+                                                href="./contact.html">Content </a>
+                                        </li>
+                                    </ul>
+                                    <div class="mt-4">
+                                        <a href="#" class="btn btn-primary-custom w-100">Book Catering</a>
+                                    </div>
+                                </div>
+                            </div>
+                    </header>
+                    <!-- End Header -->
+
+
+                    <!-- hero section -->
+                    <div class="hero">
+                        <div class="row justify-content-center mt-5 mtt">
+                            <div class="col-md-8 text-center text-dark mt-5">
+                                <div class="sarvies-box mt-5 " data-aos="fade-right">
+                                    <p> <i class="fas fa-utensils"></i> PREMIUM GATERING SERVICES</p>
+                                </div>
+                                <h2 class="fs50 fw600 mt-4 pt-10" data-aos="fade-left">Bringing Flavor to Every <br>
+                                    <span class="ornage">
+                                        Occasion
+                                        You
+                                        Love
+                                    </span>
+                                </h2>
+                                <p class="font" data-aos="fade-up">We Craft exceptional culinary experience that transfrom
+                                    every <br>
+                                    gathering into a
+                                    truly
+                                    unforgettable celebration,</p>
+                                <div class="buttons mt-5">
+                                    <a href="./book-catering.html" class="btn" data-aos="fade-right">Book Catering</a>
+                                    <a href="./menu.html" class="btn view-btn" data-aos="fade-left">View Menu</a>
+                                </div>
+
+                                <div class="line-heading mt-5" data-aos="fade-up">
+                                    <span class="line"></span>
+                                    <p class="mx-3">Fresh Ingredients</p>
+                                    <span class="line"></span>
+
+                                    <div class="line-heading ">
+                                        <span class="line"></span>
+                                        <p class="mx-3">Expert Chefs</p>
+                                        <span class="line"></span>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- End hero Section -->
+
+
+
+    <!-- Meet  -->
+    <section class="meet ">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12 col-lg-12 col-xl-6  mt-5" data-aos="fade-right">
+                    <div class="meet-content-bg-1">
+                        <div class="chif">
+                            <p class="orange-1" data-aos="fade-right">EXEGUTIVE CHIEF</p>
+                            <p class="signature-text " data-aos="fade-left"> Marcus Wellington</p>
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center d-n">
+                            <div class="text-white">
+                                <h5 class="yellow mt-4" data-aos="fade-up">Exclusive Gourmet Burger</h5>
+                                <h2 class="mt-3 fs40 text-white" data-aos="fade-right">Crefted by Chef <br> Marcus
+                                    Wellington</h2>
+                            </div>
+                            <a href="./contact.html" class="btn bg-white text-black mt-10" data-aos="fade-left">Order
+                                Now</a>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-12 col-lg-12 col-xl-6  mt-5" data-aos="fade-left">
+                    <h2 class="fs41 fw600" data-aos="fade-left">Meet Our <span class="orange-1"> Executive Chef </span>
+                    </h2>
+                    <p class="font fw600 fs20 gray mt-3">With over a decade of culinary expertise, Chef Marcus <br>
+                        Wellington crafts gourmet experiences. Trained in classical <br> French cuisine and inspired by
+                        global flavors, he creates <br> unforgettable dishes that tell a story.</p>
+
+                    <div>
+                        <div class="meet-image mt-50  ">
+                            <div class="row">
+                                <div class="col-md-6 card-bg ">
+                                    <div class="d-flex align-items-center gap-3 border-bottom">
+                                        <div class="icon">
+                                            <i class="bi bi-clock"></i>
+                                        </div>
+                                        <div class="content" data-aos="zoom-in" data-aos-delay="400">
+                                            <h3 class="font fw800">12+</h3>
+                                            <p class="font fw600">Yeras Experience</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="d-flex align-items-center gap-3 border-bottom mt-3">
+                                        <div class="icon">
+                                            <i class="bi bi-graph-up-arrow"></i>
+                                        </div>
+                                        <div class="content " data-aos="zoom-in" data-aos-delay="400">
+                                            <h3 class="font fw800">500+</h3>
+                                            <p class="font fw600">Events Served</p>
+                                        </div>
+
+                                    </div>
+
+                                    <div class="d-flex align-items-center gap-3  mt-3">
+                                        <div class="icon">
+                                            <i class="bi bi-award"></i>
+                                        </div>
+                                        <div class="content " data-aos="zoom-in" data-aos-delay="400">
+                                            <h3 class="font fw800">98%</h3>
+                                            <p class="font fw600">Client Satisfaction</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- Onionz  -->
+
+                <div class=" Onionz-title  text-center">
+                    <h2 class="fs45 font fw800 " data-aos="fade-right">Why Choose <span class="orange-1">Oninoz? </span>
+                    </h2>
+                    <p class="font fw600 mt-4 gray fs18" data-aos="fade-left">Fresh Ingredient. Authentic Taste. Total
+                        Customzation.</p>
+                </div>
+
+                <div class="col-md-6 col-lg-6 col-xl-4 col-sm-12 mt-5 pt-5 position-relative" data-aos="fade-right">
+                    <div class="card feature-card card-gradient-1 ">
+                        <div class="card-body ">
+                            <div class="icon-container-1">
+                                <img src="./assets/images/knife.png" alt="Chef's Knife" class="feature-icon knife-icon">
+                            </div>
+                            <h3 class="feature-title mt-4 mb-3">What Makes Onionz Special</h3>
+                            <p class="feature-text text-muted">
+                                We deliver more than just meals: create ingredients, homestyle cooking, and fully
+                                customizable menus tailored to your taste.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-6 col-sm-12 col-xl-4 mt-5 pt-5 position-relative" data-aos="fade-in">
+                    <div class="card feature-card card-gradient-2 ">
+                        <div class="card-body ">
+                            <div class="icon-container-2">
+                                <img src="./assets/images/bell-pepper.png" alt="Orange Bell Pepper"
+                                    class="feature-icon pepper-icon">
+                            </div>
+                            <h3 class="feature-title mt-4 mb-3">Fresh & Quality Ingredients</h3>
+                            <p class="feature-text text-muted">
+                                We carefully select farm-fresh ingredients to deliver rich flavor and wholesome
+                                nutrition in every bite.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-9 col-lg-6 col-sm-12  col-xl-4 mt-5 pt-5 position-relative" data-aos="fade-left">
+                    <div class="card feature-card card-gradient-3 ">
+                        <div class="card-body ">
+                            <div class="icon-container-3">
+                                <img src="./assets/images/chicken-leg.png" alt="Chicken Leg"
+                                    class="feature-icon chicken-icon">
+                            </div>
+                            <h3 class="feature-title mt-4 mb-3">Customize Your Own Menu</h3>
+                            <p class="feature-text text-muted">
+                                Design your ideal dining experience with customized dishes crafted to match your taste
+                                and event.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--End  Onionz  -->
+
+
+
+            <!-- Tranding  -->
+
+            <div class="tranding-title text-center ">
+                <h2 class="fs45 font fw800" data-aos="fade-left">Trending This Week </h2>
+                <p class="font fw600 mt-4 gray fs18" data-aos="fade-right">See what everyone in dhaka is loving right
+                    now. </p>
+            </div>
+
+            <div class="row">
+                <div class="col-md-12 col-lg-6 col-xl-4 mt-6" data-aos="fade-right">
+                    <div class="traing-image position-relative">
+                        <img src="./assets/images/Quinoa-Buddha-Bowl.jpg" alt="" width="100%">
+
+                        <div class="open-btn">
+                            <a href="./book-catering.html" class="btn">Open</a>
+                        </div>
+
+                        <h3 class="font text-white position-absulte">20% OFF UPTO $80</h3>
+                    </div>
+
+                    <div class="card-content bg-white p-3 ">
+                        <div class="d-flex justify-content-between">
+                            <h3 class="font">Quinoa Buddha Bowl</h3>
+                            <p class="font">Healthy</p>
+                        </div>
+
+                        <div class="d-flex gap-3 align-items-center mt-3">
+                            <span class="font font fw600"> <i class="bi bi-star-fill star"></i> 4.5 Rating</span>
+                            <span class="border-right"></span>
+                            <span class="gray font "> <i class="bi bi-clock"></i> Time 10-25 min</span>
+                            <span class="border-right"></span>
+                            <span class="gray font"> <i class="bi bi-geo-alt"></i> 0.2km</span>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-md-6 col-lg-6 col-xl-4 mt-6" data-aos="fade-in">
+                    <div class="traing-image position-relative">
+                        <img src="./assets/images/Avocado.jpg" alt="" width="100%">
+                        <div class="image-overlay"></div>
+
+
+                        <div class="open-btn">
+                            <a href="./book-catering.html" class="btn">Open</a>
+                        </div>
+
+                        <h3 class="font text-white position-absulte">BUY 1 GET 1 FREE FOR TODAY</h3>
+                    </div>
+
+                    <div class="card-content bg-white p-3 ">
+                        <div class="d-flex justify-content-between">
+                            <h3 class="font">Avocado Toast</h3>
+                            <p class="font">Burgers</p>
+                        </div>
+
+                        <div class="d-flex gap-3 align-items-center mt-3">
+                            <span class="font font fw600"> <i class="bi bi-star-fill star"></i> 4.9 Rating</span>
+                            <span class="border-right"></span>
+                            <span class="gray font "> <i class="bi bi-clock"></i> Time 30-45 min</span>
+                            <span class="border-right"></span>
+                            <span class="gray font"> <i class="bi bi-geo-alt"></i> 0.6km</span>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-md-6 col-lg-6  col-xl-4 mt-6" data-aos="fade-left">
+                    <div class="traing-image position-relative">
+                        <img src="./assets/images/Green-Smoothie.jpg" alt="" width="100%">
+
+                        <div class="image-overlay"></div>
+
+                        <div class="open-btn">
+                            <a href="book-catering.html" class="btn">Open</a>
+                        </div>
+
+                        <h3 class="font text-white position-absulte">FLAT $40 OFF ON COMBO</h3>
+                    </div>
+
+                    <div class="card-content bg-white p-3 ">
+                        <div class="d-flex justify-content-between">
+                            <h3 class="font">Green Smoothie</h3>
+                            <p class="font">Mexican</p>
+                        </div>
+
+                        <div class="d-flex gap-3 align-items-center mt-3">
+                            <span class="font font fw600"> <i class="bi bi-star-fill star"></i> 4.7 Rating</span>
+                            <span class="border-right"></span>
+                            <span class="gray font "> <i class="bi bi-clock"></i> Time 33-55 min</span>
+                            <span class="border-right"></span>
+                            <span class="gray font"> <i class="bi bi-geo-alt"></i> 0.9km</span>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- End Tranding  -->
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- cooking -->
+
+    <section class="cooking-section">
+        <div class="grid-bg"></div>
+
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7 col-md-12 mb-4 mb-lg-0" data-aos="fade-right">
+                    <h1 class="main-heading font">
+                        Master the Art of <br> Cooking with <span>Confidence</span>
+                    </h1>
+                </div>
+                <div class="col-lg-5 col-md-12 text-lg-end text-start" data-aos="fade-right">
+                    <p class="sub-heading ms-lg-auto font">
+                        Explore step-by-step recipes from around the world and turn every meal into a masterpiece.
+                    </p>
+                </div>
+
+                <div class="col-md-6 col-lg-6 col-xl-3  mt-6" data-aos="fade-right">
+                    <div class="chopping-card">
+                        <img src="./assets/images/chif-cutting.jpg" alt="Chopping">
+                        <div class="glass-badge badge-step">Step #1</div>
+                        <div class="glass-badge badge-easy">🔪 Easy to follow recipes</div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-6 col-xl-3 mt-6 mt-50" data-aos="fade-up">
+                    <div class="quote-card">
+                        <div class="heart-icon"><i class="bi bi-heart"></i></div>
+                        <h2 class="quote-text">“Cooking has never been this easy!”</h2>
+
+                        <div class="profile-section">
+                            <img src="./assets/images/girl-chif.jpg" alt="Samntha Lia" class="profile-img">
+                            <div>
+                                <p class="profile-name">Samntha Lia</p>
+                                <p class="profile-role">Master chef 2026</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-6 col-xl-3  mt-6 mt-50" data-aos="fade-up">
+                    <div class="panels-container">
+                        <div class="small-panel panel-pink">
+                            <div class="panel-icon"><i class="fa-solid fa-award"></i></div>
+                            <div>
+                                <p class="p-title">Achievement</p>
+                                <p class="p-desc">Cook 3 foods today</p>
+                            </div>
+                        </div>
+
+                        <div class="small-panel panel-orange">
+                            <div class="panel-icon"><i class="fa-solid fa-utensils"></i></div>
+                            <div>
+                                <p class="p-title">Live Now</p>
+                                <p class="p-desc">Chef Mark Samntha</p>
+                            </div>
+                        </div>
+
+                        <div class="small-panel panel-green">
+                            <div class="panel-icon"><i class="fa-solid fa-bell-concierge"></i></div>
+                            <div>
+                                <p class="p-title">Today's Recipe</p>
+                                <p class="p-desc">Spaghettis Bolognese</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6  col-lg-6 col-xl-3  mt-6 mt-50" data-aos="fade-left">
+                    <div class="live-card">
+                        <img src="./assets/images/chef-girl-2.jpg" alt="Live Chef">
+
+                        <div class="viewers-badge"><i class="bi bi-eye"></i> 100+</div>
+                        <div class="live-status"><i class="bi bi-record-circle"></i> Live</div>
+
+                        <div class="live-overlay">
+                            <h3>Cook with <br> Master Chefs</h3>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="panorama-slider-section">
+        <div class="container" data-aos="fade-up">
+            <div class="carousel-container" id="panorama-slider">
+                <div class="carousel-card" data-video="gimNce_NsoM">
+                    <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                        alt="Chef 1">
+                    <div class="play-button"><svg viewBox="0 0 24 24">
+                            <path d="M8 5v14l11-7z" />
+                        </svg></div>
+                </div>
+                <div class="carousel-card" data-video="7orjzzJ6VtA">
+                    <img src="https://images.unsplash.com/photo-1581349485608-9469926a8e5e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                        alt="Chefs having fun">
+                    <div class="play-button"><svg viewBox="0 0 24 24">
+                            <path d="M8 5v14l11-7z" />
+                        </svg></div>
+                </div>
+
+                <div class="carousel-card" data-video="OUgKxX6H6CM">
+                    <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                        alt="Cooking pan">
+                    <div class="play-button"><svg viewBox="0 0 24 24">
+                            <path d="M8 5v14l11-7z" />
+                        </svg></div>
+                </div>
+                <div class="carousel-card" data-video="R41N-0Ge_40">
+                    <img src="./assets/images/Quinoa-Buddha-Bowl.jpg" alt="Chef preparing salad">
+                    <div class="play-button"><svg viewBox="0 0 24 24">
+                            <path d="M8 5v14l11-7z" />
+                        </svg></div>
+                </div>
+                <div class="carousel-card" data-video="TORw4qdYSRE">
+                    <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                        alt="Chef chopping vegetables">
+                    <div class="play-button"><svg viewBox="0 0 24 24">
+                            <path d="M8 5v14l11-7z" />
+                        </svg></div>
+                </div>
+
+            </div>
+
+            <div class="slider-controls">
+                <button class="btn-1 btn-outline-secondary rounded-circle" id="prevBtn"><i
+                        class="fa-solid fa-arrow-left"></i></button>
+                <button class="btn-1 btn-outline-secondary rounded-circle" id="nextBtn"><i
+                        class="fa-solid fa-arrow-right"></i></button>
+            </div>
+        </div>
+
+
+
+        <div class="modal fade" id="videoModal" tabindex="-1" aria-labelledby="videoModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-lg modal-dialog-centered">
+                <div class="modal-content bg-transparent border-0">
+                    <div class="modal-header border-0 pb-2">
+                        <button type="button" class="btn-close btn-close-white ms-auto" data-bs-dismiss="modal"
+                            aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body p-0">
+                        <div class="ratio ratio-16x9 shadow-lg rounded overflow-hidden">
+                            <iframe id="youtubeIframe" src="" title="YouTube video"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                allowfullscreen></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- FAQ Section -->
+
+    <section class="faq">
+        <div class="container">
+            <div class="row pt-6 pt-10">
+                <div class="col-md-12 col-lg-5 mt-6">
+                    <h2 class="fs45 font lh-base   " data-aos="fade-right">Frequently <br> Asked <span
+                            class="orange-1">Question </span></h2>
+                    <div class="faq-image mt-5" data-aos="fade-right">
+                        <img src="./assets/images/faq-image.png" alt="" width="100%">
+                    </div>
+                </div>
+
+
+                <div class="col-md-12 col-lg-7 mt-6">
+                    <div class="accordion custom-accordion" id="faqAccordion">
+
+                        <div class="accordion-item" data-aos="fade-left">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseOne">
+                                    What type of cuisine do you offer?
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse show"
+                                data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    We specialize in a variety of delicious dishes including local favorites,
+                                    international cuisine, and chef-crafted signature meals made with fresh ingredients.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item" data-aos="fade-left">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseTwo">
+                                    Do you offer home delivery or takeaway?
+                                </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Yes, we offer both home delivery and takeaway services. You can place your order
+                                    through our website or by calling our hotline directly.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item" data-aos="fade-left">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseThree">
+                                    How can I make a reservation?
+                                </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    You can easily make a reservation through our online booking system on the website
+                                    or by contacting our front desk.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item" data-aos="fade-left">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseFour">
+                                    Do you have vegetarian or vegan options?
+                                </button>
+                            </h2>
+                            <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Absolutely! We have a dedicated selection of vegetarian and vegan dishes prepared
+                                    with the same care and fresh ingredients as our main menu.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item" data-aos="fade-left">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseFive">
+                                    What are your opening hours?
+                                </button>
+                            </h2>
+                            <div id="collapseFive" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    We are open daily from 10:00 AM to 11:00 PM. Special timings may apply on public
+                                    holidays.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item" data-aos="fade-left">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseSix">
+                                    Do you offer catering services for events?
+                                </button>
+                            </h2>
+                            <div id="collapseSix" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Yes, we provide full catering services for corporate events, weddings, and private
+                                    parties. Contact our events team for custom menu options.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item" data-aos="fade-left">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseSeven">
+                                    Are your ingredients fresh and hygienic?
+                                </button>
+                            </h2>
+                            <div id="collapseSeven" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Quality is our priority. We source fresh ingredients daily and follow strict hygiene
+                                    standards in our kitchen to ensure the best experience for our guests.
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+
+
+            </div>
+        </div>
+        </div>
+    </section>
+    <!-- End  FAQ Section  -->
+
+
+
+    <!-- food -->
+    <section class="food bg-black mt-6">
+        <div class="container">
+            <div class="row text-white">
+                <div class="col-md-6 col-lg-3 mt-5 text-center pt-5" data-aos="fade-right">
+                    <div class="bg-white-1 p-3">
+                        <img src="./assets/images/chikhan-plat.png" alt="" width="80%" class="mt-5 mt-60 ">
+                        <h3 class="font mt-3 pb-3">Grilled Chickhen</h3>
+                    </div>
+                </div>
+                <div class="col-md-6  col-lg-5   text-center mt-6 mt-70" data-aos="fade-up">
+                    <h2 class="text-white fs40 font mt-3">Oder Delicious Food Right to your <span
+                            class="orange-1">Doorstep</span></h2>
+                    <p class="mt-4">Craving someting tasty? Discover the best around you and get it delived fast, Fresh.
+                        and hassle-free.</p>
+                    <a href="./contact.html" class="btn mt-4">Order Now </a>
+                </div>
+
+                <div class="col-md-6 col-lg-3  text-center mtt-50 " data-aos="fade-left">
+                    <div class="bg-white-2 p-3">
+                        <h3 class="font mt-3 mb-3 text-white">Shimap Plat</h3>
+                        <img src="./assets/images/shimap-plat.png" alt="" width="80%" class="mb-5 mbb ">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+
+
+
+    <!-- Footer -->
+    <footer class="footer-sec  ">
+        <div class="container">
+            <div class="row g-4 pt-5 ">
+                <div class="col-lg-4 col-md-6 col-sm-6 tx" data-aos="fade-right">
+                    <h4 class="mb-4"><img src="./assets/images/footer-logo.png" alt="logo" width="45px"><span
+                            class=" ms-3">Caterly </span></h4>
+                    <p class="text-muted pe-4">Bringing flavor and elegance to <br> every occasion you Since 2014</p>
+                </div>
+                <div class="col-lg-2 col-md-6 col-sm-6 pt-10 col-6" data-aos="fade-up">
+                    <h5 class="footer-title ms-4">Quick Links</h5>
+                    <ul class="footer-links mt-4">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Our Services</a></li>
+                        <li><a href="#">Menu</a></li>
+                        <li><a href="#">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-6 col-6" data-aos="fade-up">
+                    <h5 class="footer-title ms-4">Services</h5>
+                    <ul class="footer-links  mt-4">
+                        <li><a href="#">Wedding Catering</a></li>
+                        <li><a href="#">Corporate Events</a></li>
+                        <li><a href="#">Private Parties</a></li>
+                        <li><a href="#">Custom Menu</a></li>
+                        <li><a href="#">Event Planning</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-6" data-aos="fade-left">
+                    <h5 class="footer-title ms-4">Contact Us</h5>
+                    <ul class="footer-icons mt-4">
+                        <li class="fw600"><i class="fas fa-phone text-primary me-2  footer-icon "></i> +1 800 123 4567
+                        </li>
+                        <li class="fw600"><i class="fas fa-envelope text-primary me-2  footer-icon "></i>
+                            hello@caterly.com</li>
+                        <li class="fw600"><i class="bi bi-geo-alt footer-icon me-2"></i> 123 loaction Culinery <br> lane
+                            New York, NY 10001</li>
+                        <li class="mt-3">
+                            <a href="#" class="me-3 fs-5 text-dark "><i class="fab fa-instagram icon-1"></i></a>
+                            <a href="#" class="me-3 fs-5 text-dark "><i class="fab fa-facebook icon-1"></i></a>
+                            <a href="#" class="fs-5 text-dark"><i class="fab fa-twitter icon-1"></i></a>
+
+
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="mt-5 mb-4 border-secondary">
+            <div class="text-center text-muted fs18 font fw600 pb-5">
+                &copy; 2026 Caterly. All rights reserved. Crafted with passion for exceptional experiences.
+            </div>
+        </div>
+        </div>
+    </footer>
+    <!-- End  Footer-->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./assets/main js/main.js"></script>
+</body>
+
+</html>

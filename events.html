@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Events</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.8.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Great+Vibes&family=Playfair+Display:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <!-- <link rel="stylesheet" href="./assets/css/style.css"> -->
+</head>
+
+<style>
+    :root {
+        --primary-color: #ff6b35;
+        --dark-bg: #121212;
+        --dark-text: #2d2d2d;
+        --light-bg: #fdfbf9;
+        --card-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    }
+
+    .breadcrumb-item a {
+        text-decoration: none;
+        color: var(--primary-color);
+    }
+
+    .breadcrumb-item {
+        color: white !important;
+    }
+
+    .breadcrumb-item+.breadcrumb-item::before {
+        color: white !important;
+    }
+
+    body {
+        font-family: 'Poppins', sans-serif;
+        background-color: var(--light-bg);
+        color: var(--dark-text);
+        overflow-x: hidden;
+    }
+
+
+    h2,
+    h3,
+    h4,
+    h5 {
+        font-family: 'Playfair Display', serif;
+        font-weight: 800 !important;
+        color: black;
+    }
+
+
+    /* ===== Header  === */
+
+    .custom-navbar {
+        background-color: #010201;
+        padding: 15px 20px;
+        border-radius: 50px;
+    }
+
+    .navbar-brand {
+        color: white !important;
+        font-weight: 600;
+        font-size: 1.5rem;
+        align-items: center;
+        display: flex;
+        gap: 10px;
+    }
+
+    .navbar-brand i {
+        color: var(--primary);
+    }
+
+    .active-1 {
+        color: #f05a22 !important;
+        border-bottom: solid 1px #f05a22;
+    }
+
+    .nav-link {
+        color: #ddd !important;
+        font-size: 0.95rem;
+        margin: 0 10px;
+        transition: color 0.3s;
+    }
+
+    .nav-link:hover {
+        color: #d25d32 !important;
+    }
+
+    .nav-icons i {
+        color: white;
+        margin-right: 15px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .nav-icons i:hover {
+        color: var(--primary);
+    }
+
+
+
+    .btn-primary-custom {
+        font-family: 'Plus Jakarta Sans', sans-serif !important;
+
+    }
+
+    .navbar-nav .nav-link {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        font-weight: 500;
+    }
+
+    .font {
+        font-family: 'Plus Jakarta Sans', sans-serif !important;
+    }
+
+    h2,
+    h3,
+    h4,
+    h5 {
+        font-family: 'Playfair Display', serif;
+        font-weight: 800 !important;
+        color: black;
+    }
+
+    p {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    .navbar-brand span {
+        font-family: 'Playfair Display', serif;
+        font-size: 30px;
+    }
+
+    /* ==== End Navbar ==== */
+
+    .fs20 {
+        font-size: 18px;
+    }
+
+    .gray {
+        color: rgb(92, 87, 87);
+    }
+
+
+
+    /* --- Buttons --- */
+    .btn {
+        background-color: #f05a22;
+        color: white;
+        border-radius: 30px;
+        padding: 15px 25px;
+        font-weight: 700;
+        border: none;
+        transition: all 0.3s ease;
+        font-family: 'Playfair Display', serif;
+
+
+    }
+
+    .btn:hover {
+        background-color: #d14918;
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(240, 90, 34, 0.3);
+        color: white;
+    }
+
+    .orange-1 {
+        color: #f05a22;
+        font-weight: 900;
+    }
+
+
+    /* --- Hero Section --- */
+    .events-hero {
+        padding: 100px 0;
+        background: linear-gradient(rgba(18, 18, 18, 0.7), rgba(18, 18, 18, 0.7)),
+            url('https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&q=80&w=1920') center/cover fixed;
+        color: #fff;
+        text-align: center;
+    }
+
+    /* --- Event Cards --- */
+    .event-card {
+        background: #fff;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: var(--card-shadow);
+        transition: 0.4s ease;
+        position: relative;
+        height: 100%;
+    }
+
+    .event-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 40px rgba(255, 107, 53, 0.15);
+    }
+
+    .event-img-wrap {
+        position: relative;
+        height: 220px;
+        overflow: hidden;
+    }
+
+    .event-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: 0.5s ease;
+    }
+
+    .event-card:hover .event-img {
+        transform: scale(1.08);
+    }
+
+    .event-date-badge {
+        position: absolute;
+        top: 15px;
+        right: 15px;
+        background: rgba(255, 255, 255, 0.95);
+        color: var(--primary-color);
+        padding: 8px 15px;
+        border-radius: 12px;
+        text-align: center;
+        font-weight: 600;
+        line-height: 1.2;
+        backdrop-filter: blur(5px);
+        z-index: 2;
+    }
+
+    .event-date-badge span {
+        display: block;
+        font-size: 1.4rem;
+        color: var(--dark-text);
+    }
+
+    .event-content {
+        padding: 25px;
+    }
+
+    .event-meta {
+        font-size: 0.85rem;
+        color: #777;
+        margin-bottom: 15px;
+    }
+
+    .event-meta i {
+        color: var(--primary-color);
+        margin-right: 5px;
+    }
+
+    /* --- Seamless Infinite Scroll Slider --- */
+    .gallery-section {
+        background: var(--dark-bg);
+        padding: 60px 0;
+        overflow: hidden;
+        margin-top: 50px;
+    }
+
+    .gallery-title {
+        color: #fff;
+        text-align: center;
+        margin-bottom: 40px;
+    }
+
+    .scroller {
+        max-width: 100vw;
+        overflow: hidden;
+        position: relative;
+        /* Fade edges for a premium look */
+        -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+        mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+    }
+
+    .scroller__inner {
+        display: flex;
+        gap: 1.5rem;
+        width: max-content;
+        /* The animation that drives the seamless loop */
+        animation: scroll 30s linear infinite;
+    }
+
+    .scroller__inner:hover {
+        animation-play-state: paused;
+    }
+
+    .gallery-item {
+        width: 300px;
+        height: 200px;
+        border-radius: 15px;
+        object-fit: cover;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        border: 2px solid rgba(255, 255, 255, 0.1);
+    }
+
+    @keyframes scroll {
+        to {
+            /* Translate exactly half of the duplicated content width to ensure 0 jerks */
+            transform: translateX(calc(-50% - 0.75rem));
+        }
+    }
+
+    /* --- Animations --- */
+    .reveal {
+        opacity: 0;
+        transform: translateY(30px);
+        transition: 0.8s all ease;
+    }
+
+    .reveal.active {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+
+
+
+
+    /* ===  Footer === */
+    .footer-sec {
+        width: 100%;
+        border-radius: 20px;
+        background-image: url(../food-delivery-2/assets/images/card-image.avif);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        margin-top: 25px;
+    }
+
+    footer ul li {
+        margin-top: 10px;
+        list-style: none;
+        color: gray;
+        font-family: 'Plus Jakarta Sans', sans-serif !important;
+    }
+
+    footer ul li:hover {
+        transform: skew(1)
+    }
+
+
+    footer h5 {
+        font-size: 22px;
+        font-family: 'Plus Jakarta Sans', sans-serif !important;
+    }
+
+    footer p {
+        font-size: 17px;
+        font-weight: 500;
+        font-family: 'Plus Jakarta Sans', sans-serif !important;
+
+    }
+
+    footer ul li a {
+        text-decoration: none;
+        color: rgb(110, 110, 110);
+        font-weight: 500;
+        font-size: 17px;
+    }
+
+    .footer-icon {
+        color: #ff6320 !important;
+        font-size: 20px;
+    }
+
+    .icon-1 {
+        background-color: #f36325;
+        padding: 15px;
+        border-radius: 50%;
+        color: white;
+        margin-top: 10px;
+    }
+
+
+
+    /* Hover Eeffct footer */
+
+    footer a {
+        text-decoration: none;
+        color: inherit;
+        position: relative;
+        transition: color 0.3s ease;
+        padding-bottom: 2px;
+    }
+
+    footer a:hover {
+        color: #f36325;
+    }
+
+    footer a::after {
+        content: '';
+        position: absolute;
+        width: 0;
+        height: 2px;
+        bottom: 0;
+        left: 0;
+        background-color: #f36325;
+        transition: width 0.3s ease-in-out;
+    }
+
+    footer a:hover::after {
+        width: 100%;
+    }
+
+
+    .footer-icons a i {
+        transition: all 0.3s ease-in-out;
+        display: inline-block;
+    }
+
+    .footer-icons a:hover i {
+        color: #ffffff;
+        transform: scale(1.0) translateY(-3px);
+        filter: drop-shadow(0px 5px 8px rgba(255, 163, 15, 0.4));
+    }
+
+    .footer-icons a::after {
+        display: none !important;
+    }
+
+    .fs41 {
+        font-size: 45px;
+    }
+
+
+
+
+    @keyframes fadeInCheck {
+        from {
+            opacity: 0;
+            transform: translateY(10px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    /* === End Footer === */
+
+
+
+
+
+    /* Responsive Fixes */
+    @media (max-width: 991px) {
+        .cards-wrapper {
+            justify-content: center;
+        }
+
+        .quote-card,
+        .panels-container,
+        .live-card {
+            margin-top: 20px;
+        }
+
+        .main-heading {
+            font-size: 2.8rem;
+        }
+
+        .offcanvas {
+            background-color: #000000;
+        }
+    }
+
+    @media (min-width: 992px) and (max-width: 1200px) {
+
+        .navbar-brand img {
+            width: 35px;
+        }
+
+        .navbar-brand span {
+            font-family: 'Playfair Display', serif;
+            font-size: 23px;
+        }
+    }
+
+    .active-1 {
+        color: #f05a22 !important;
+        border-bottom: solid 1px #f05a22;
+    }
+
+       @media (max-width: 540px) {
+
+    .tx{
+        text-align: center !important;
+    }
+    .pt-10{
+        padding-top: 10px !important;
+    }
+    }
+</style>
+</head>
+
+<body>
+
+
+
+
+
+    <!-- Header -->
+    <header class="pt-3 sticky-top">
+
+        <div class="container">
+            <nav class="navbar navbar-expand-lg custom-navbar  sticky-top align-items-center">
+                <a class="navbar-brand" href="./index.html"><img src="./assets/images/logo.png" alt="logo" width="45px">
+                    <span>
+                        Caterly </span></a>
+                <button class="navbar-toggler border-0 shadow-none text-white" type="button" data-bs-toggle="offcanvas"
+                    data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar">
+                    <i class="fas fa-bars fs-3"></i>
+                </button>
+
+                <div class="collapse navbar-collapse d-none d-lg-flex" id="navbarNav">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a class="nav-link" href="./index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./services.html">Services</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./menu.html">Menu</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link active-1" href="./events.html">Events</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./contact.html">Content </a></li>
+                    </ul>
+                    <div class="d-flex align-items-center nav-icons">
+                        <i class="fas fa-search"></i>
+                        <i class="fas fa-phone"></i>
+                        <a href="#" class="btn btn-primary-custom ms-3">Book Catering</a>
+                    </div>
+                </div>
+            </nav>
+
+            <div class="offcanvas offcanvas-end " tabindex="-1" id="offcanvasNavbar"
+                aria-labelledby="offcanvasNavbarLabel">
+                <div class="offcanvas-header border-bottom border-secondary">
+                    <h5 class="offcanvas-title" id="offcanvasNavbarLabel">
+                        <img src="./assets/images/logo.png" alt="logo" width="45px"> <span class="text-white ms-3">
+                            Caterly </span>
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
+                        aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                        <li class="nav-item mb-2"><a class="nav-link fs-5" href="./index.html">Home</a></li>
+                        <li class="nav-item mb-2"><a class="nav-link fs-5" href="./services.html">Services</a></li>
+                        <li class="nav-item mb-2"><a class="nav-link fs-5" href="./menu.html">Menu</a></li>
+                        <li class="nav-item mb-2"><a class="nav-link fs-5" href="./about.html">About</a></li>
+                        <li class="nav-item mb-2"><a class="nav-link fs-5 active-1" href="./events.html">Events</a></li>
+                        <li class="nav-item mb-2"><a class="nav-link fs-5" href="./events.html">Content </a></li>
+                    </ul>
+                    <div class="mt-4">
+                        <a href="./book-catering.html" class="btn btn-primary-custom w-100">Book Catering</a>
+                    </div>
+                </div>
+            </div>
+    </header>
+    <!-- End Header -->
+
+    <header class="events-hero">
+        <ol class="breadcrumb justify-content-center">
+            <li class="breadcrumb-item"><a href="#">Home</a></li>
+            <li class="breadcrumb-item white" aria-current="page">Events</li>
+        </ol>
+        <div class="container reveal">
+            <h2 class="display-4  mb-3 fw600 text-white">Exclusive <span style="color: var(--primary-color);">Culinary
+                    Events</span></h2>
+            <p class="lead">Join us for unforgettable nights of fine dining, masterclasses, and wine tasting.</p>
+            <button class="btn btn-outline-light rounded-pill px-4 py-2 mt-3"
+                style="border-color: var(--primary-color); ">Book Private Event</button>
+        </div>
+    </header>
+
+    <section class="py-5 mt-4">
+        <div class="container">
+            <div class="text-center mb-5 reveal">
+                <h2 class="serif-font">Upcoming Gatherings</h2>
+                <div class="mx-auto"
+                    style="width: 50px; height: 3px; background: var(--primary-color); border-radius: 5px;"></div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6 reveal">
+                    <div class="event-card">
+                        <div class="event-img-wrap">
+                            <div class="event-date-badge"><span>24</span> Apr</div>
+                            <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&q=80&w=600"
+                                alt="Wine Tasting" class="event-img">
+                        </div>
+                        <div class="event-content">
+                            <h4 class="serif-font">Premium Wine & Cheese Tasting</h4>
+                            <div class="event-meta">
+                                <span class="me-3"><i class="fas fa-clock"></i> 7:00 PM - 10:00 PM</span>
+                                <span><i class="fas fa-map-marker-alt"></i> Main Lounge</span>
+                            </div>
+                            <p class="text-muted small">Explore a curated selection of vintage wines paired with
+                                artisanal cheeses from around the world.</p>
+                            <a href="#" class="text-decoration-none fw-bold"
+                                style="color: var(--primary-color);">Reserve Seat <i
+                                    class="fas fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 reveal">
+                    <div class="event-card">
+                        <div class="event-img-wrap">
+                            <div class="event-date-badge"><span>05</span> May</div>
+                            <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&q=80&w=600"
+                                alt="Cooking Masterclass" class="event-img">
+                        </div>
+                        <div class="event-content">
+                            <h4 class="serif-font">Masterclass: Italian Pasta</h4>
+                            <div class="event-meta">
+                                <span class="me-3"><i class="fas fa-clock"></i> 11:00 AM - 2:00 PM</span>
+                                <span><i class="fas fa-map-marker-alt"></i> Chef's Kitchen</span>
+                            </div>
+                            <p class="text-muted small">Learn the art of making perfect pasta from scratch with our
+                                Executive Chef Marcus Wellington.</p>
+                            <a href="#" class="text-decoration-none fw-bold"
+                                style="color: var(--primary-color);">Reserve Seat <i
+                                    class="fas fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 reveal">
+                    <div class="event-card">
+                        <div class="event-img-wrap">
+                            <div class="event-date-badge"><span>18</span> May</div>
+                            <img src="../food-delivery-2/assets/images/Gala-Dinner.jpg" alt="Gala Dinner"
+                                class="event-img">
+                        </div>
+                        <div class="event-content">
+                            <h4 class="serif-font">Summer Solstice Gala Dinner</h4>
+                            <div class="event-meta">
+                                <span class="me-3"><i class="fas fa-clock"></i> 8:00 PM - Midnight</span>
+                                <span><i class="fas fa-map-marker-alt"></i> Grand Terrace</span>
+                            </div>
+                            <p class="text-muted small">An exclusive 7-course tasting menu featuring seasonal summer
+                                ingredients and live acoustic music.</p>
+                            <a href="#" class="text-decoration-none fw-bold"
+                                style="color: var(--primary-color);">Reserve Seat <i
+                                    class="fas fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery-section reveal">
+        <h3 class="serif-font gallery-title">Moments from Past Events</h3>
+
+        <div class="scroller">
+            <ul class="scroller__inner list-unstyled m-0" id="scrollerInner">
+                <li><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&q=80&w=300"
+                        class="gallery-item" alt="Gallery"></li>
+                <li><img src="https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&q=80&w=300"
+                        class="gallery-item" alt="Gallery"></li>
+                <li><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=300"
+                        class="gallery-item" alt="Gallery"></li>
+                <li><img src="https://images.unsplash.com/photo-1544148103-0773bf10d330?auto=format&fit=crop&q=80&w=300"
+                        class="gallery-item" alt="Gallery"></li>
+                <li><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&q=80&w=300"
+                        class="gallery-item" alt="Gallery"></li>
+            </ul>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer-sec  ">
+        <div class="container">
+            <div class="row g-4 pt-5 ">
+                <div class="col-lg-4 col-md-6 col-sm-6 tx">
+                    <h4 class="mb-4"><img src="./assets/images/footer-logo.png" alt="logo" width="45px"><span
+                            class=" ms-3">Caterly </span></h4>
+                    <p class="text-muted pe-4">Bringing flavor and elegance to <br> every occasion you Since 2014</p>
+                </div>
+                <div class="col-lg-2 col-md-6 col-sm-6 col-6">
+                    <h5 class="footer-title ms-4">Quick Links</h5>
+                    <ul class="footer-links mt-4">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Our Services</a></li>
+                        <li><a href="#">Menu</a></li>
+                        <li><a href="#">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-6 col-6">
+                    <h5 class="footer-title ms-4">Services</h5>
+                    <ul class="footer-links  mt-4">
+                        <li><a href="#">Wedding Catering</a></li>
+                        <li><a href="#">Corporate Events</a></li>
+                        <li><a href="#">Private Parties</a></li>
+                        <li><a href="#">Custom Menu</a></li>
+                        <li><a href="#">Event Planning</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <h5 class="footer-title ms-4">Contact Us</h5>
+                    <ul class="footer-icons mt-4">
+                        <li class="fw600"><i class="fas fa-phone text-primary me-2  footer-icon "></i> +1 800 123 4567
+                        </li>
+                        <li class="fw600"><i class="fas fa-envelope text-primary me-2  footer-icon "></i>
+                            hello@caterly.com</li>
+                        <li class="fw600"><i class="bi bi-geo-alt footer-icon me-2"></i> 123 loaction Culinery <br> lane
+                            New York, NY 10001</li>
+                        <li class="mt-3">
+                            <a href="#" class="me-3 fs-5 text-dark "><i class="fab fa-instagram icon-1"></i></a>
+                            <a href="#" class="me-3 fs-5 text-dark "><i class="fab fa-facebook icon-1"></i></a>
+                            <a href="#" class="fs-5 text-dark"><i class="fab fa-twitter icon-1"></i></a>
+
+
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="mt-5 mb-4 border-secondary">
+            <div class="text-center text-muted fs18 font fw600 pb-5">
+                &copy; 2026 Caterly. All rights reserved. Crafted with passion for exceptional experiences.
+            </div>
+        </div>
+        </div>
+    </footer>
+    <!-- End  Footer-->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // --- 1. Reveal Animations ---
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 100;
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+        window.addEventListener("scroll", reveal);
+        reveal();
+
+        // --- 2. Seamless Infinite Loop Logic ---
+        // Dynamically duplicating the inner content to ensure it NEVER jerks or breaks on any screen width
+        const scrollerInner = document.getElementById("scrollerInner");
+        const scrollerContent = Array.from(scrollerInner.children);
+
+        scrollerContent.forEach(item => {
+            const duplicatedItem = item.cloneNode(true);
+            duplicatedItem.setAttribute('aria-hidden', true); // For accessibility so screen readers ignore duplicates
+            scrollerInner.appendChild(duplicatedItem);
+        });
+    </script>
+
+
+</body>
+
+</html>
